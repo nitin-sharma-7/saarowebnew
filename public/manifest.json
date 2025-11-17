@@ -1,0 +1,13 @@
+{
+  "name": "Saaro Health",
+  "short_name": "Saaro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8F6CB4",
+  "description": "Find top doctors, compare treatments, and book a free appointment with Saaro Health.",
+  "icons": [
+    { "src": "/logo.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

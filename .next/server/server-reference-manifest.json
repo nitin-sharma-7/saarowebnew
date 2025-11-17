@@ -1,0 +1,42 @@
+{
+  "node": {
+    "7f093b592ec09b5f096ba539c7d34a568e0d936760": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/_not-found/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/specialties/[slug]/[city]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/doctors/[speciality]/[city]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/doctors/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/specialties/[slug]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CHP-EC1003AU%5C%5COneDrive%5C%5CDesktop%5C%5Csaaroweb%5C%5Csrc%5C%5Ccomponents%5C%5Clayout%5C%5CLayout.jsx%22%2C%5B%7B%22id%22%3A%227f093b592ec09b5f096ba539c7d34a568e0d936760%22%2C%22exportedName%22%3A%22default%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/_not-found/page": "rsc",
+        "app/specialties/[slug]/[city]/page": "rsc",
+        "app/doctors/[speciality]/[city]/page": "rsc",
+        "app/doctors/page": "rsc",
+        "app/specialties/[slug]/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "1Y5OSRUhi1615ePhdOMGrOqlUFC4Z0C3C6oAB4G9rDI="
+}

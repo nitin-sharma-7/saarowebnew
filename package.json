@@ -1,0 +1,29 @@
+{
+  "name": "saaro-health-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "generate-xml": "node generate-xml.js"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.6",
+    "lucide-react": "^0.525.0",
+    "next": "15.4.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-error-boundary": "6.0.0",
+    "react-icons": "^5.5.0",
+    "react-slick": "^0.30.3",
+    "react-stepper-horizontal": "^1.0.11",
+    "react-virtuoso": "4.14.0",
+    "xmlbuilder": "^15.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4"
+  }
+}

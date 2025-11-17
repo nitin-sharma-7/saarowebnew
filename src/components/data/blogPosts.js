@@ -1,0 +1,32 @@
+export const blogPosts = [
+  {
+    slug: "choose-right-surgeon-india",
+    title: "How to Choose the Right Surgeon in India",
+    excerpt: "Key factors like experience, hospital accreditation, outcomes, and patient reviews can help you select the best surgeon for your condition.",
+    category: "Patient Education",
+    author: "Saaro Care Team",
+    date: "2025-08-10",
+    readTime: 6,
+    tags: ["surgeon", "hospital", "checklist"],
+  },
+  {
+    slug: "cashless-insurance-surgery-guide",
+    title: "Cashless Insurance for Surgery: A Complete Guide",
+    excerpt: "Understand eligibility, documents, TPA process, and timelines to smoothly avail cashless surgery in network hospitals.",
+    category: "Insurance",
+    author: "Insurance Desk",
+    date: "2025-08-18",
+    readTime: 7,
+    tags: ["cashless", "insurance", "TPA"],
+  },
+  {
+    slug: "daycare-surgeries-recovery-tips",
+    title: "Top 10 Daycare Surgeries and Recovery Tips",
+    excerpt: "From cataract to piles—learn what to expect before, during, and after common daycare procedures.",
+    category: "Recovery",
+    author: "Clinical Team",
+    date: "2025-08-22",
+    readTime: 5,
+    tags: ["daycare", "recovery", "tips"],
+  },
+];

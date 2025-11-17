@@ -1,0 +1,50 @@
+@import "tailwindcss";
+/* In your global CSS file (e.g., styles/globals.css) */
+@import "../branding/fonts.css";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
+
+html, body {
+  overflow-x: hidden;
+}
+
+/* Ensure dropdowns are visible */
+.dropdown-menu {
+  z-index: 1000 !important;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* global.css or Tailwind config */
+
+.animate-slide {
+  animation: slide 25s linear infinite;
+}
+.surgery-card:hover {
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+/* globals.css or inside reviews.module.css */
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+/* Optional: Add this in globals.css */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #e0e0e0;
+  border-radius: 6px;
+}
